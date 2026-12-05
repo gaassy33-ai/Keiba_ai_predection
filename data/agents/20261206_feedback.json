@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-06",
+  "status": "api_error",
+  "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chiv99jUbu36rqKrJ9kf6, path: /v1/messages, type: invalid_request_error)"
+}
