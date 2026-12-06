@@ -2526,5 +2526,101 @@
     ],
     "quinella_payout": 40910,
     "is_g1": false
+  },
+  "202606050102": {
+    "top2": [
+      "2",
+      "8"
+    ],
+    "quinella_payout": 7590,
+    "is_g1": false
+  },
+  "202606050110": {
+    "top2": [
+      "1",
+      "4"
+    ],
+    "quinella_payout": 150,
+    "is_g1": false
+  },
+  "202609050103": {
+    "top2": [
+      "3",
+      "4"
+    ],
+    "quinella_payout": 11630,
+    "is_g1": false
+  },
+  "202607040101": {
+    "top2": [
+      "12",
+      "6"
+    ],
+    "quinella_payout": 4590,
+    "is_g1": false
+  },
+  "202606050202": {
+    "top2": [
+      "10",
+      "6"
+    ],
+    "quinella_payout": 1400,
+    "is_g1": false
+  },
+  "202606050210": {
+    "top2": [
+      "10",
+      "4"
+    ],
+    "quinella_payout": 8190,
+    "is_g1": false
+  },
+  "202609050206": {
+    "top2": [
+      "10",
+      "3"
+    ],
+    "quinella_payout": 1720,
+    "is_g1": false
+  },
+  "202609050208": {
+    "top2": [
+      "12",
+      "4"
+    ],
+    "quinella_payout": 710,
+    "is_g1": false
+  },
+  "202607040201": {
+    "top2": [
+      "5",
+      "6"
+    ],
+    "quinella_payout": 6030,
+    "is_g1": false
+  },
+  "202607040203": {
+    "top2": [
+      "1",
+      "10"
+    ],
+    "quinella_payout": 5910,
+    "is_g1": false
+  },
+  "202607040211": {
+    "top2": [
+      "11",
+      "12"
+    ],
+    "quinella_payout": 750,
+    "is_g1": true
+  },
+  "202607040212": {
+    "top2": [
+      "12",
+      "3"
+    ],
+    "quinella_payout": 960,
+    "is_g1": false
   }
 }
