@@ -2726,5 +2726,37 @@
     ],
     "quinella_payout": 840,
     "is_g1": false
+  },
+  "202606050610": {
+    "top2": [
+      "1",
+      "3"
+    ],
+    "quinella_payout": 280,
+    "is_g1": false
+  },
+  "202609050609": {
+    "top2": [
+      "4",
+      "9"
+    ],
+    "quinella_payout": 3000,
+    "is_g1": false
+  },
+  "202609050611": {
+    "top2": [
+      "13",
+      "18"
+    ],
+    "quinella_payout": 18150,
+    "is_g1": true
+  },
+  "202607040603": {
+    "top2": [
+      "16",
+      "2"
+    ],
+    "quinella_payout": 5720,
+    "is_g1": false
   }
 }
